@@ -63,6 +63,14 @@ p, h1, h2, h3, h4, h5, h6 {
     text-wrap: nowrap;
 }
 
+.code {
+    font-family: monospace;
+    background: rgb(var(--abyssal-anchor-fish));
+    border-radius: 4px;
+    color: rgb(var(--background-primary));
+    padding-inline: 4px;
+}
+
 h1, .heading-1 {
     font-size: 4.5rem;
     font-weight: 600;
